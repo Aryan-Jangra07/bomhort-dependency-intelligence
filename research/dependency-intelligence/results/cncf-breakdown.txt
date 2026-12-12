@@ -1,0 +1,13 @@
+npm      unsupported-ecosystem  no-usable-version      798  e.g. ['pkg:npm/%40babel/core@', 'pkg:npm/%40babel/preset-env@', 'pkg:npm/%40babel/preset-react@']
+maven    unsupported-ecosystem  no-usable-version      142  e.g. ['pkg:maven/com.thesamet.scalapb/scalapb-runtime-grpc_${scala.compat.version}@0.11.13', 'pkg:maven/com.fasterxml.jackson.core/jackson-databind@unknown', 'pkg:maven/com.fasterxml.jackson.module/jackson-module-kotlin@unknown']
+golang   not-found              -                      124  e.g. ['pkg:golang/github.com/argoproj/argo-cd/get-previous-release@v0.0.0-unknown', 'pkg:golang/github.com/cortexproject/weaveworks-common@v0.0.0-20250902164925-0315015a8b9f', 'pkg:golang/github.com/thanos-community/galaxycache@v0.0.0-20211122094458-3a32041a1f1e']
+pypi     unsupported-ecosystem  no-usable-version       79  e.g. ['pkg:pypi/dapr', 'pkg:pypi/dapr-ext-workflow', 'pkg:pypi/flask']
+cargo    not-found              -                       50  e.g. ['pkg:cargo/bcvk-qemu@0.1.0', 'pkg:cargo/dummyguest@0.10.0', 'pkg:cargo/hyperlight-fuzz@0.0.0']
+generic  unsupported-ecosystem  -                       49  e.g. ['pkg:generic/tmp.iiiybbrexu@0.0.0', 'pkg:generic/tmp.3ik8sxb0nx@0.0.0', 'pkg:generic/tmp.ptdf7r6sa0@0.0.0']
+npm      not-found              -                       30  e.g. ['pkg:npm/helm2@1.0.0', 'pkg:npm/ui-test@1.0.0', 'pkg:npm/vulnerable-app@1.0.0']
+pypi     not-found              -                        8  e.g. ['pkg:pypi/basic-openai-agent@0.1.0', 'pkg:pypi/basic@0.1', 'pkg:pypi/hitl-tools@0.1.0']
+maven    not-found              -                        3  e.g. ['pkg:maven/io.confluent/kafka-avro-serializer@6.2.10', 'pkg:maven/com.linkedin.cruisecontrol/cruise-control-metrics-reporter@2.5.146', 'pkg:maven/com.linkedin.cruisecontrol/cruise-control@2.5.146']
+golang answered 8654 with /vN major-version path 944
+
+# PURLs for libraries endoflife.date tracks that the prototype rules table does not map
+{'kubernetes': 57, 'react': 7, 'nextjs': 3, 'vue': 1, 'spring-framework': 1, 'angular': 2, 'electron': 1, 'jquery': 1} total 73

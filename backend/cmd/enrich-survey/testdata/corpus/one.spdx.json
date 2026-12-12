@@ -1,0 +1,30 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "fixture-app",
+  "documentNamespace": "https://example.com/sbom/fixture-app",
+  "creationInfo": { "created": "2026-12-08T00:00:00Z", "creators": ["Tool: fixture"] },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-lodash", "name": "lodash", "versionInfo": "1.0.0", "downloadLocation": "NOASSERTION",
+      "externalRefs": [{ "referenceCategory": "PACKAGE-MANAGER", "referenceType": "purl", "referenceLocator": "pkg:npm/lodash@1.0.0" }]
+    },
+    {
+      "SPDXID": "SPDXRef-gomod", "name": "github.com/example/gone", "versionInfo": "v1.0.0", "downloadLocation": "NOASSERTION",
+      "externalRefs": [{ "referenceCategory": "PACKAGE-MANAGER", "referenceType": "purl", "referenceLocator": "pkg:golang/github.com/example/gone@v1.0.0" }]
+    },
+    {
+      "SPDXID": "SPDXRef-libc6", "name": "libc6", "versionInfo": "2.31-13", "downloadLocation": "NOASSERTION",
+      "externalRefs": [{ "referenceCategory": "PACKAGE-MANAGER", "referenceType": "purl", "referenceLocator": "pkg:deb/debian/libc6@2.31-13?arch=amd64&distro=debian-10" }]
+    },
+    {
+      "SPDXID": "SPDXRef-placeholder", "name": "lib", "versionInfo": "unknown", "downloadLocation": "NOASSERTION",
+      "externalRefs": [{ "referenceCategory": "PACKAGE-MANAGER", "referenceType": "purl", "referenceLocator": "pkg:maven/com.example/lib@unknown" }]
+    },
+    {
+      "SPDXID": "SPDXRef-noversion", "name": "noversion", "downloadLocation": "NOASSERTION",
+      "externalRefs": [{ "referenceCategory": "PACKAGE-MANAGER", "referenceType": "purl", "referenceLocator": "pkg:npm/noversion" }]
+    }
+  ]
+}

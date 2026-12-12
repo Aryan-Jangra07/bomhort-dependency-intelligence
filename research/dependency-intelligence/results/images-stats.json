@@ -1,0 +1,31 @@
+{
+  "corpus": "images",
+  "distinct": 2611,
+  "packages": 2847,
+  "parse_errors": null,
+  "run_at": "2026-12-08T11:34:20.71078554Z",
+  "sboms": 10,
+  "source_urls": [
+    "https://api.deps.dev",
+    "https://endoflife.date"
+  ],
+  "sources": {
+    "deps.dev": {
+      "requests": 251,
+      "p50_ns": 94764862,
+      "p95_ns": 111663025,
+      "causes": {
+        "not-found": 2,
+        "ok": 249
+      }
+    },
+    "endoflife.date": {
+      "requests": 7,
+      "p50_ns": 67632362,
+      "p95_ns": 301829610,
+      "causes": {
+        "ok": 7
+      }
+    }
+  }
+}

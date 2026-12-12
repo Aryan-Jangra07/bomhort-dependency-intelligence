@@ -1,0 +1,31 @@
+{
+  "corpus": "cncf",
+  "distinct": 18959,
+  "packages": 50110,
+  "parse_errors": null,
+  "run_at": "2026-12-08T11:34:56.221757622Z",
+  "sboms": 220,
+  "source_urls": [
+    "https://api.deps.dev",
+    "https://endoflife.date"
+  ],
+  "sources": {
+    "deps.dev": {
+      "requests": 9219,
+      "p50_ns": 105078588,
+      "p95_ns": 140665342,
+      "causes": {
+        "not-found": 188,
+        "ok": 9031
+      }
+    },
+    "endoflife.date": {
+      "requests": 1,
+      "p50_ns": 531184157,
+      "p95_ns": 531184157,
+      "causes": {
+        "ok": 1
+      }
+    }
+  }
+}
